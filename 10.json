@@ -1,0 +1,41 @@
+{
+  "name": "NFTzWORLD LONE #10 — ONE · BLOOD",
+  "description": "One eye. The owl is the other. Wolf eyes in the dark. Click the glass. An owl pops. The screech. Emotion Ruin. Color Blood. Robinhood 4663.",
+  "image": "https://nftzworld.github.io/lone/10.jpg",
+  "animation_url": "https://nftzworld.github.io/lone/play-10.html",
+  "external_url": "https://opensea.io/NFTzWORLD",
+  "attributes": [
+    {
+      "trait_type": "Emotion",
+      "value": "Ruin"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Blood"
+    },
+    {
+      "trait_type": "Shape",
+      "value": "Almond"
+    },
+    {
+      "trait_type": "Size",
+      "value": "Covering"
+    },
+    {
+      "trait_type": "Set",
+      "value": "One"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Lone"
+    },
+    {
+      "trait_type": "Shop",
+      "value": "NFTzWORLD"
+    },
+    {
+      "trait_type": "Media",
+      "value": "HTML animation_url"
+    }
+  ]
+}

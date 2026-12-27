@@ -1,0 +1,41 @@
+{
+  "name": "NFTzWORLD LONE #8 — COLD · ICE",
+  "description": "Patience below zero. Wolf eyes in the dark. Click the glass. An owl pops. The screech. Emotion Cold. Color Ice. Robinhood 4663.",
+  "image": "https://nftzworld.github.io/lone/8.jpg",
+  "animation_url": "https://nftzworld.github.io/lone/play-8.html",
+  "external_url": "https://opensea.io/NFTzWORLD",
+  "attributes": [
+    {
+      "trait_type": "Emotion",
+      "value": "Cold"
+    },
+    {
+      "trait_type": "Color",
+      "value": "Ice"
+    },
+    {
+      "trait_type": "Shape",
+      "value": "Almond"
+    },
+    {
+      "trait_type": "Size",
+      "value": "Large"
+    },
+    {
+      "trait_type": "Set",
+      "value": "Pair"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Lone"
+    },
+    {
+      "trait_type": "Shop",
+      "value": "NFTzWORLD"
+    },
+    {
+      "trait_type": "Media",
+      "value": "HTML animation_url"
+    }
+  ]
+}
